@@ -13,7 +13,7 @@ Dado que cuentas con un hardware excelente (Ryzen 9 5900X, 32GB RAM y AMD RX 680
 
 Checklist de Ejecución:
 
-[ ] Instalar Dependencias de Python: Crea un entorno virtual (venv o conda) e instala las bibliotecas necesarias: pip install streamlit ollama pandas.
+[ ] Instalar Dependencias de Python: Crea un entorno virtual (venv o conda) e instala las bibliotecas necesarias: pip install streamlit ollama.
 
 [ ] Desplegar Ollama (Modo GPU AMD): Inicia el contenedor Docker mapeando los dispositivos gráficos para que la RX 6800 acelere la inferencia.
 
